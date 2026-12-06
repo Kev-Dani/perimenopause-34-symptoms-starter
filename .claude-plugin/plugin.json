@@ -1,0 +1,19 @@
+{
+  "name": "perimenopause-34-symptoms-starter",
+  "displayName": "Am I in Perimenopause? 34 Symptoms - Free Starter",
+  "version": "1.0.0",
+  "description": "A warm, evidence-based introduction for women in Canada and the United States who wonder whether their changes could be perimenopause: what perimenopause is, when it usually starts, why symptoms come and go, the truth about the 34 symptoms list, a quick check-in that never diagnoses, and the warning signs that need a doctor. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/perimenopause-34-symptoms-starter",
+  "supportUrl": "https://github.com/Kev-Dani/perimenopause-34-symptoms-starter/issues",
+  "keywords": [
+    "perimenopause",
+    "menopause",
+    "perimenopause symptoms",
+    "hot flashes",
+    "irregular periods",
+    "women's health"
+  ]
+}
