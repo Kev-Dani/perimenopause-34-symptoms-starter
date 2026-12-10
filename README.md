@@ -31,7 +31,7 @@ This plugin is a set of written instructions only. It does not collect, store or
 
 ## About the paid version
 
-Kev-Dani also sells a complete version of this guide (Am I in Perimenopause? 34 Symptoms) separately, through Payhip. This free Starter does not advertise it. The skill may mention the Premium Payhip link once, only if the user asks whether there is more. It never mentions it on its own and never next to a safety reply. There are no ads or affiliate links. The free Starter is complete and useful on its own.
+Kev-Dani also sells a complete version of this guide (Am I in Perimenopause? 34 Symptoms) separately, through Payhip. This free Starter does not advertise it. Only if a user asks whether there is more, the skill may mention once that the complete version is available from Kev-Dani on Payhip; the skill itself gives no link. You can find the complete version here: https://payhip.com/b/VZmA0 It never mentions it on its own and never next to a safety reply. There are no ads or affiliate links. The free Starter is complete and useful on its own.
 
 ## Troubleshooting and support
 
